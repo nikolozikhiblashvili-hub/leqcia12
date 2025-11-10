@@ -1,0 +1,211 @@
+body{
+background-color: rgb(212, 212, 212);
+ font-family: 'Poppins', sans-serif;
+}
+header{
+    display: flex;
+justify-content: space-between;
+
+z-index: 1;
+}
+.skilled{
+    font-size: 30px;
+    position: relative;
+    left: 20px;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+.main1{
+    position: relative;;
+    bottom: -500px;
+}
+.b{
+    background:linear-gradient(135deg, #ff005d, #ff0088);
+    width: 170px;
+    height: 58px;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    font-weight: bolder;
+    font-size: 17px;
+    
+}
+header{
+    position: sticky;
+    top: 0px;
+}
+.b1{
+   background-color: rgb(13, 0, 64);
+   color: white;
+    width: 175px;
+    height: 60px;
+    border: none;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.single2{
+    position: absolute;
+    top: -120px;
+    right:  -350px;
+    z-index: 0;
+}
+.single{
+ position: relative;
+ left: 80px;
+}
+.party{
+    display: flex;
+   
+    gap:120px;
+}
+.grapha{
+    background: linear-gradient(135deg, #ff005d, #ff0088);
+     width: 350px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-left: 30px;
+     border-radius: 15px;
+}
+.grapha1{
+    background-color: rgb(255, 255, 255);
+      width: 350px;
+    height: 300px;
+     border-radius: 15px;
+}
+.grapha2{
+    background-color: rgb(255, 255, 255);
+      width: 350px;
+    height: 300px;
+     border-radius: 15px;
+}
+.party2{
+    margin-top: 30px;
+    position: relative;
+    left: 30px;
+    display: flex;
+    gap:120px;
+    border-radius: 30px;
+}
+.grapa {
+border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+      width: 350px;
+    height: 300px;
+  border-radius:15px;
+  
+    
+}
+.p1{
+    display: flex;
+    justify-content: center;
+     font-size: 25px;
+     opacity: 1;
+     font-weight: bolder;
+     color: white;
+}
+.top{
+    position: relative;
+    top: -20px;
+    left: 20px;
+}
+h2{
+    margin-left: 20px;
+}
+p{
+    margin-left: 20px;
+    opacity: 0.5;
+    width: 90%;
+}
+.button{
+    font-size: 20px;
+    position: relative;
+    left: 20px;
+    border: none;
+    color: #ff0088;
+    font-weight: bolder;
+}
+.p2{
+width: 74%;
+position: relative;
+left: -20px;
+}
+footer{
+   
+    position: relative;
+    top: 600px;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(27, 27, 75);
+    height: 120px;
+    align-items: center;
+    color: white;
+}
+h3{
+    font-size: 30px;
+}
+.buton{
+  background:linear-gradient(135deg, #00087a, #ff0088);
+  width: 140px;
+  height: 50px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 15px;
+  font-weight: bolder;
+}
+@media screen and ( max-width: 700px){
+    .none{
+        display: none;
+    }
+      .party2{
+        display: flex;
+        flex-direction: column;
+        left: 0px;
+       
+    }
+    .party{
+ display: flex;
+        flex-direction: column;
+    }
+    .center{
+        display: flex;
+        justify-content: center;
+       
+    }
+.main{
+    display: flex;
+    flex-direction: column;
+}
+.single{
+    position: relative;
+    left: 20px;
+}
+.single3{
+ display: flex;
+ justify-content: center;
+}
+.grapha{
+    margin-left: 0%;
+}
+.center1{
+    display: flex;
+    justify-content: center;
+}
+}
+@media screen and ( min-width: 700px){
+    .block{
+        display: none;
+     
+    }
+  
+
+}
